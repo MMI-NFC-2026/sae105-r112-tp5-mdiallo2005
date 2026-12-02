@@ -5,7 +5,7 @@ const lightbox = document.querySelector("#lightbox");
 
 const lightBoxImg  = document.querySelector("#lightbox img");
 
-__________?.addEventListener("click", () => ________.close());
+lightBoxImg?.addEventListener("click", () => lightBox.close());
 
 document.body.addEventListener("click", (evt) => {
   if (!evt.target.matches("[data-full-img]")) return;
